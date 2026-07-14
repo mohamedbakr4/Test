@@ -9,7 +9,9 @@ export default function CameraCard({
 }) {
   const selected = qty > 0;
   return (
-    <div className={`relative   flex min-[1312px]:flex-col max-[1312px]:flex-row gap-2 ${`... ${selected? "border-indigo-500 ring-2 ring-indigo-200 bg-indigo-50/40": "border-slate-200 bg-white hover:border-indigo-200"}`}  items-center rounded-2xl   bg-white p-4 shadow-sm  min-[1312px]:h-[370px] max-[1312px]:h-[220] min-w-[270px] max-w-[500px]    flex-1  `} >
+    <div
+      className={`relative   flex min-[1312px]:flex-col max-[1312px]:flex-row gap-2 ${`... ${selected ? "border-indigo-500 ring-2 ring-indigo-200 bg-indigo-50/40" : "border-slate-200 bg-white hover:border-indigo-200"}`}  items-center rounded-2xl   bg-white p-4 shadow-sm  min-[1312px]:h-[370px] max-[1312px]:h-[220] min-w-[270px] max-w-[500px]    flex-1  `}
+    >
       {cam.badge && (
         <span className="absolute -left-[-10px] sm:-top-[-50px] lg:-top-[-20px] max-[639px]:-top-[-50px]   z-10 rounded-full bg-indigo-600 px-2.5 py-1 text-[11px] font-bold text-white shadow-sm">
           {cam.badge}
