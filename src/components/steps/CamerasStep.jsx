@@ -2,9 +2,23 @@ import StepShell from "../StepShell";
 import CameraCard from "../CameraCard";
 import { CAMERAS, STEPS } from "../../data/products";
 
-export default function CamerasStep({ isOpen, onToggle, camQty, setCamQty, camColor, setCamColor, summary, onNext }) {
+export default function CamerasStep({
+  isOpen,
+  onToggle,
+  camQty,
+  setCamQty,
+  camColor,
+  setCamColor,
+  summary,
+  onNext,
+}) {
   return (
-    <StepShell step={STEPS[0]} isOpen={isOpen} onToggle={onToggle} summary={summary}>
+    <StepShell
+      step={STEPS[0]}
+      isOpen={isOpen}
+      onToggle={onToggle}
+      summary={summary}
+    >
       <div className="flex flex-wrap gap-3 justify-center items-center  ">
         {CAMERAS.map((cam) => (
           <CameraCard

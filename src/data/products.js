@@ -11,7 +11,7 @@ export const CAMERAS = [
       {
         label: "White",
         hex: "#f5f5f0",
-        img: `${import.meta.env.BASE_URL}7377c4c026acb3c476e41ccec1e0376490ee2cb9 (1).png `,
+        img: `${import.meta.env.BASE_URL}7377c4c026acb3c476e41ccec1e0376490ee2cb9 (1).png`,
       },
       {
         label: "Grey",
@@ -30,7 +30,7 @@ export const CAMERAS = [
     name: "Wyze Cam Pan v3",
     desc: "360° pan and 180° tilt security camera.",
     image: `${import.meta.env.BASE_URL}6e1650a4902c8e51d612c6363434bb36c8d74688.png`,
-    colors: [{ label: "White", hex: "#f5f5f0",img:"/public/6e1650a4902c8e51d612c6363434bb36c8d74688.png" }],
+    colors: [{ label: "White", hex: "#f5f5f0",img:`${import.meta.env.BASE_URL}6e1650a4902c8e51d612c6363434bb36c8d74688.png` }],
     price: 34.98,
     original: 39.98,
     defaultQty: 2,
@@ -42,8 +42,8 @@ export const CAMERAS = [
     desc: "2K floodlight camera with a wide angle view for your garage.",
     image: `${import.meta.env.BASE_URL}96d92fa4f08e0bdd9fa6fd7b1e59231ec3d3d38b.png`,
     colors: [
-      { label: "White", hex: "#f5f5f0",img:"/public/96d92fa4f08e0bdd9fa6fd7b1e59231ec3d3d38b.png" },
-      { label: "Black", hex: "#1a1a1a",img:"/public/96d92fa4f08e0bdd9fa6fd7b1e59231ec3d3d38b.png" },
+      { label: "White", hex: "#f5f5f0",img:`${import.meta.env.BASE_URL}96d92fa4f08e0bdd9fa6fd7b1e59231ec3d3d38b.png` },
+      { label: "Black", hex: "#1a1a1a",img:`${import.meta.env.BASE_URL}96d92fa4f08e0bdd9fa6fd7b1e59231ec3d3d38b.png` },
     ],
     price: 69.98,
     original: 89.98,
@@ -55,7 +55,7 @@ export const CAMERAS = [
     name: "Wyze Duo Cam Doorbell",
     desc: "Two cameras. Two views. Double the porch protection.",
     image: `${import.meta.env.BASE_URL}0d7c4e5400ad8bef25d0ac786f415794250cefd5.png`,
-    colors: [{ label: "Black", hex: "#1a1a1a",img:"/public/0d7c4e5400ad8bef25d0ac786f415794250cefd5.png" }],
+    colors: [{ label: "Black", hex: "#1a1a1a",img:`${import.meta.env.BASE_URL}0d7c4e5400ad8bef25d0ac786f415794250cefd5.png` }],
     price: 89.98,
     original: null,
     defaultQty: 0,
@@ -67,8 +67,8 @@ export const CAMERAS = [
     desc: "Protect anywhere, free. 2.5K HDR. No power outlet or electrician needed.",
     image: `${import.meta.env.BASE_URL}25ced552047f1e871354f9620f3a60c5948b3b1a.png`,
     colors: [
-      { label: "White", hex: "#f5f5f0",img:"/public/25ced552047f1e871354f9620f3a60c5948b3b1a.png" },
-      { label: "Black", hex: "#1a1a1a",img:"/public/25ced552047f1e871354f9620f3a60c5948b3b1a.png" },
+      { label: "White", hex: "#f5f5f0",img:`${import.meta.env.BASE_URL}25ced552047f1e871354f9620f3a60c5948b3b1a.png` },
+      { label: "Black", hex: "#1a1a1a",img:`${import.meta.env.BASE_URL}25ced552047f1e871354f9620f3a60c5948b3b1a.png` },
     ],
     price: 99.98,
     original: null,
